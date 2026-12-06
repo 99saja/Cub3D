@@ -1,0 +1,10 @@
+NO textures/wall_n.xpm
+SO textures/wall_s.xpm
+WE textures/wall_w.xpm
+EA textures/wall_e.xpm
+F 255,105,180
+C 139,69,19
+1011111111
+1000000001
+111111N111
+1111111111
